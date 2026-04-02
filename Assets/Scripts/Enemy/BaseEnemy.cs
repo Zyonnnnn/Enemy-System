@@ -37,6 +37,9 @@ public abstract class BaseEnemy : MonoBehaviour
             transform.position = Vector3.MoveTowards(transform.position, playerPosition, moveSpeed * Time.deltaTime);
         }
     }
+
+    public float GetDetectRange() => detectRange;
+    public float GetMoveSpeed() => moveSpeed;
     
     protected abstract void Attack();
     protected abstract void CheckPlayerInRange();
