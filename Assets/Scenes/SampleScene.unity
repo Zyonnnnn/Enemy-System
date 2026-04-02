@@ -706,8 +706,8 @@ MonoBehaviour:
   health: 3
   strength: 6
   moveSpeed: 1
-  detectRange: 3
-  attackRange: 10
+  detectRange: 10
+  attackRange: 6
 --- !u!65 &1320390463
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -791,7 +791,7 @@ Transform:
   m_GameObject: {fileID: 1320390461}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.7, y: 3.4, z: -15.9}
+  m_LocalPosition: {x: -1.7, y: 0.7, z: -15.9}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
